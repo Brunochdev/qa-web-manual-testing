@@ -13,6 +13,7 @@ Simulate the work of a QA analyst by creating test documentation, executing test
 
 ## Estrutura do Projeto — Project Structure
 
+```
 qa-web-manual-testing
 ├── README.md
 ├── test-plan
@@ -21,3 +22,4 @@ qa-web-manual-testing
 │ └── test-cases.xlsx
 └── bug-reports
 └── BUG-001-checkout-whitespace.md
+```
