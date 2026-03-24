@@ -7,7 +7,7 @@ Os campos do formulário de checkout aceitam valores compostos apenas por espaç
 The checkout form fields accept values composed only of whitespace characters.
 
 ## Passos para reproduzir — Steps to reproduce
-
+```
 1. Acessar https://www.saucedemo.com  
 2. Fazer login com credenciais válidas  
 3. Adicionar um produto ao carrinho  
@@ -15,7 +15,8 @@ The checkout form fields accept values composed only of whitespace characters.
 5. Clicar em "Checkout"  
 6. Inserir apenas espaços nos campos First Name, Last Name e Postal Code  
 7. Clicar em "Continue"
-
+```
+```
 1. Access https://www.saucedemo.com  
 2. Login with valid credentials  
 3. Add a product to the cart  
@@ -23,7 +24,7 @@ The checkout form fields accept values composed only of whitespace characters.
 5. Click "Checkout"  
 6. Enter only whitespace characters in First Name, Last Name and Postal Code fields  
 7. Click "Continue"
-
+```
 ## Resultado esperado — Expected result
 
 O sistema deve impedir o envio do formulário e exibir uma mensagem de erro informando que os campos são obrigatórios.
