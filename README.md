@@ -23,3 +23,7 @@ qa-web-manual-testing
 └── bug-reports
 └── BUG-001-checkout-whitespace.md
 ```
+
+## 📸 Preview
+![Documentation preview](test-cases/test-case-preview.png)
+
